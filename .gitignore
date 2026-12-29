@@ -1,0 +1,8 @@
+# Simulasyon ciktilari
+build/
+*.vcd
+*.out
+
+# macOS
+.DS_Store
+Icon?
